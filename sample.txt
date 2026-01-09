@@ -1,0 +1,9 @@
+ <test name="TechNinjaTest">
+    <classes>
+		<<class name="com.techninja.qa.testcases.Register"/>
+		<class name="com.techninja.qa.testcases.Login"/>
+         <class name="com.techninja.qa.testcases.search"/> -->
+         <class name="com.techninja.qa.testcases.DragDropExample"/> 
+    </classes> 
+  </test> <!-- Test -->
+</suite> 
