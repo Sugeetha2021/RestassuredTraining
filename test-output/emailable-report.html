@@ -8,15 +8,74 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="8">Automation Suite</th></tr>
-<tr><td><a href="#t0">Regression Tests</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">4,495</td><td></td><td></td></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">Test</a></td><td class="num">15</td><td class="num">0</td><td class="num">0</td><td class="num attn">3</td><td class="num">61,199</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Automation Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Regression Tests &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">tests.LoginTestList</td><td><a href="#m0">invalidLoginTest</a></td><td rowspan="1">1766038465241</td><td rowspan="1">36</td></tr><tr><th colspan="4">Regression Tests &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">tests.LoginTestList</td><td><a href="#m1">validLoginTest</a></td><td rowspan="1">1766038467168</td><td rowspan="1">189</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">jq.PracticeCode.BrokenImagesTest</td><td><a href="#m0">testBrokenImages</a></td><td rowspan="1">1768041702517</td><td rowspan="1">9</td></tr><tr class="failedodd"><td rowspan="1">jq.PracticeCode.ScreenshotTest</td><td><a href="#m1">takeScreenshot</a></td><td rowspan="1">1768041705081</td><td rowspan="1">11</td></tr><tr class="failedeven"><td rowspan="1">tests.LoginTestList</td><td><a href="#m2">invalidLoginTest</a></td><td rowspan="1">1768041743138</td><td rowspan="1">1</td></tr><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="4">jq.PracticeCode.AlertHandlingTest</td><td><a href="#m3">handleConfirmationAlert</a></td><td rowspan="1">1768041731581</td><td rowspan="1">82</td></tr><tr class="passedeven"><td><a href="#m4">handlePromptAlert</a></td><td rowspan="1">1768041731666</td><td rowspan="1">93</td></tr><tr class="passedeven"><td><a href="#m5">handlePromptAlertDismiss</a></td><td rowspan="1">1768041731761</td><td rowspan="1">75</td></tr><tr class="passedeven"><td><a href="#m6">handleSimpleAlert</a></td><td rowspan="1">1768041731492</td><td rowspan="1">86</td></tr><tr class="passedodd"><td rowspan="1">jq.PracticeCode.BasicAuthTest</td><td><a href="#m7">testBasicAuth</a></td><td rowspan="1">1768041694747</td><td rowspan="1">3864</td></tr><tr class="passedeven"><td rowspan="1">jq.PracticeCode.CheckboxTest</td><td><a href="#m8">testCheckBoxes</a></td><td rowspan="1">1768041714631</td><td rowspan="1">117</td></tr><tr class="passedodd"><td rowspan="1">jq.PracticeCode.ContextMenuTest</td><td><a href="#m9">testContextMenu</a></td><td rowspan="1">1768041709707</td><td rowspan="1">174</td></tr><tr class="passedeven"><td rowspan="1">jq.PracticeCode.DisappearingElementsTest</td><td><a href="#m10">testDisappearingElements</a></td><td rowspan="1">1768041736512</td><td rowspan="1">488</td></tr><tr class="passedodd"><td rowspan="1">jq.PracticeCode.DragDropExample</td><td><a href="#m11">testDragAndDrop</a></td><td rowspan="1">1768041748803</td><td rowspan="1">305</td></tr><tr class="passedeven"><td rowspan="1">jq.PracticeCode.DropdownTest</td><td><a href="#m12">testDropdownSelection</a></td><td rowspan="1">1768041726145</td><td rowspan="1">316</td></tr><tr class="passedodd"><td rowspan="1">jq.PracticeCode.ExplicitWaitExample</td><td><a href="#m13">testLoginWithExplicitWait</a></td><td rowspan="1">1768041750538</td><td rowspan="1">397</td></tr><tr class="passedeven"><td rowspan="1">jq.PracticeCode.FileUploadTest</td><td><a href="#m14">testFileUpload</a></td><td rowspan="1">1768041741633</td><td rowspan="1">511</td></tr><tr class="passedodd"><td rowspan="1">jq.PracticeCode.ImplicitWaitExample</td><td><a href="#m15">testLoginWithImplicitWait</a></td><td rowspan="1">1768041716388</td><td rowspan="1">343</td></tr><tr class="passedeven"><td rowspan="1">tests.LoginTest</td><td><a href="#m16">sampleTest</a></td><td rowspan="1">1768041705297</td><td rowspan="1">1</td></tr><tr class="passedodd"><td rowspan="1">tests.LoginTestList</td><td><a href="#m17">validLoginTest</a></td><td rowspan="1">1768041744020</td><td rowspan="1">90</td></tr></tbody>
 </table>
-<h2>Regression Tests</h2><h3 id="m0">tests.LoginTestList#invalidLoginTest</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Intentional Failure
+<h2>Test</h2><h3 id="m0">jq.PracticeCode.BrokenImagesTest#testBrokenImages</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.170)
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.7&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [73e93ae6f8b16421d16cad350b3adb2a, findElements {using=tag name, value=img}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sugir\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57357}, goog:processID: 20808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57357/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 73e93ae6f8b16421d16cad350b3adb2a
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElements(ElementLocation.java:182)
+	at org.openqa.selenium.remote.ElementLocation.findElements(ElementLocation.java:103)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElements(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElements(RemoteWebDriver.java:362)
+	at jq.PracticeCode.BrokenImagesTest.testBrokenImages(BrokenImagesTest.java:32)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">jq.PracticeCode.ScreenshotTest#takeScreenshot</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.170)
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.7&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [36cb7f5439f919c9c4b7d22538c830ab, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sugir\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63254}, goog:processID: 6584, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63254/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 36cb7f5439f919c9c4b7d22538c830ab
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:591)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:595)
+	at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:321)
+	at jq.PracticeCode.ScreenshotTest.takeScreenshot(ScreenshotTest.java:29)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 32 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">tests.LoginTestList#invalidLoginTest</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Intentional Failure
 	at tests.LoginTestList.invalidLoginTest(LoginTestList.java:17)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 ... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">tests.LoginTestList#validLoginTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">jq.PracticeCode.AlertHandlingTest#handleConfirmationAlert</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">jq.PracticeCode.AlertHandlingTest#handlePromptAlert</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">jq.PracticeCode.AlertHandlingTest#handlePromptAlertDismiss</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">jq.PracticeCode.AlertHandlingTest#handleSimpleAlert</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">jq.PracticeCode.BasicAuthTest#testBasicAuth</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">jq.PracticeCode.CheckboxTest#testCheckBoxes</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">jq.PracticeCode.ContextMenuTest#testContextMenu</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">jq.PracticeCode.DisappearingElementsTest#testDisappearingElements</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">jq.PracticeCode.DragDropExample#testDragAndDrop</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">jq.PracticeCode.DropdownTest#testDropdownSelection</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">jq.PracticeCode.ExplicitWaitExample#testLoginWithExplicitWait</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">jq.PracticeCode.FileUploadTest#testFileUpload</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">jq.PracticeCode.ImplicitWaitExample#testLoginWithImplicitWait</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m16">tests.LoginTest#sampleTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m17">tests.LoginTestList#validLoginTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

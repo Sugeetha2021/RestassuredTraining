@@ -1,17 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+<testng-results ignored="0" total="18" passed="15" failed="3" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-18T11:44:23 IST" name="Automation Suite" finished-at="2025-12-18T11:44:27 IST" duration-ms="4495">
+  <suite started-at="2026-01-10T16:11:29 IST" name="Suite" finished-at="2026-01-10T16:12:31 IST" duration-ms="61199">
     <groups>
     </groups>
-    <test started-at="2025-12-18T11:44:23 IST" name="Regression Tests" finished-at="2025-12-18T11:44:27 IST" duration-ms="4495">
-      <class name="tests.LoginTestList">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTestList@20b2475a]" started-at="2025-12-18T11:44:23 IST" name="setup" finished-at="2025-12-18T11:44:25 IST" duration-ms="1996" status="PASS">
+    <test started-at="2026-01-10T16:11:29 IST" name="Test" finished-at="2026-01-10T16:12:31 IST" duration-ms="61199">
+      <class name="tests.LoginTest">
+        <test-method signature="sampleTest()[pri:0, instance:tests.LoginTest@dd05255]" started-at="2026-01-10T16:11:45 IST" name="sampleTest" finished-at="2026-01-10T16:11:45 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sampleTest -->
+      </class> <!-- tests.LoginTest -->
+      <class name="jq.PracticeCode.AlertHandlingTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:jq.PracticeCode.AlertHandlingTest@3fc2959f]" started-at="2026-01-10T16:12:06 IST" name="setup" finished-at="2026-01-10T16:12:11 IST" duration-ms="4843" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="invalidLoginTest()[pri:0, instance:tests.LoginTestList@20b2475a]" started-at="2025-12-18T11:44:25 IST" name="invalidLoginTest" finished-at="2025-12-18T11:44:25 IST" duration-ms="36" status="FAIL">
+        <test-method signature="handleSimpleAlert()[pri:1, instance:jq.PracticeCode.AlertHandlingTest@3fc2959f]" started-at="2026-01-10T16:12:11 IST" name="handleSimpleAlert" finished-at="2026-01-10T16:12:11 IST" duration-ms="86" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleSimpleAlert -->
+        <test-method signature="handleConfirmationAlert()[pri:2, instance:jq.PracticeCode.AlertHandlingTest@3fc2959f]" started-at="2026-01-10T16:12:11 IST" name="handleConfirmationAlert" finished-at="2026-01-10T16:12:11 IST" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleConfirmationAlert -->
+        <test-method signature="handlePromptAlert()[pri:3, instance:jq.PracticeCode.AlertHandlingTest@3fc2959f]" started-at="2026-01-10T16:12:11 IST" name="handlePromptAlert" finished-at="2026-01-10T16:12:11 IST" duration-ms="93" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handlePromptAlert -->
+        <test-method signature="handlePromptAlertDismiss()[pri:4, instance:jq.PracticeCode.AlertHandlingTest@3fc2959f]" started-at="2026-01-10T16:12:11 IST" name="handlePromptAlertDismiss" finished-at="2026-01-10T16:12:11 IST" duration-ms="75" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handlePromptAlertDismiss -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:jq.PracticeCode.AlertHandlingTest@3fc2959f]" started-at="2026-01-10T16:12:11 IST" name="teardown" finished-at="2026-01-10T16:12:12 IST" duration-ms="180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- jq.PracticeCode.AlertHandlingTest -->
+      <class name="jq.PracticeCode.ContextMenuTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:jq.PracticeCode.ContextMenuTest@6a78afa0]" started-at="2026-01-10T16:11:45 IST" name="setUp" finished-at="2026-01-10T16:11:49 IST" duration-ms="4407" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testContextMenu()[pri:0, instance:jq.PracticeCode.ContextMenuTest@6a78afa0]" started-at="2026-01-10T16:11:49 IST" name="testContextMenu" finished-at="2026-01-10T16:11:49 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContextMenu -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:jq.PracticeCode.ContextMenuTest@6a78afa0]" started-at="2026-01-10T16:11:49 IST" name="tearDown" finished-at="2026-01-10T16:11:50 IST" duration-ms="164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jq.PracticeCode.ContextMenuTest -->
+      <class name="tests.LoginTestList">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTestList@385c9627]" started-at="2026-01-10T16:12:22 IST" name="setup" finished-at="2026-01-10T16:12:23 IST" duration-ms="803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidLoginTest()[pri:0, instance:tests.LoginTestList@385c9627]" started-at="2026-01-10T16:12:23 IST" name="invalidLoginTest" finished-at="2026-01-10T16:12:23 IST" duration-ms="1" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[Intentional Failure]]>
@@ -54,23 +100,302 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- invalidLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTestList@20b2475a]" started-at="2025-12-18T11:44:25 IST" name="tearDown" finished-at="2025-12-18T11:44:25 IST" duration-ms="288" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTestList@385c9627]" started-at="2026-01-10T16:12:23 IST" name="tearDown" finished-at="2026-01-10T16:12:23 IST" duration-ms="171" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTestList@20b2475a]" started-at="2025-12-18T11:44:25 IST" name="setup" finished-at="2025-12-18T11:44:27 IST" duration-ms="1584" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTestList@385c9627]" started-at="2026-01-10T16:12:23 IST" name="setup" finished-at="2026-01-10T16:12:24 IST" duration-ms="706" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="validLoginTest()[pri:0, instance:tests.LoginTestList@20b2475a]" started-at="2025-12-18T11:44:27 IST" name="validLoginTest" finished-at="2025-12-18T11:44:27 IST" duration-ms="189" status="PASS">
+        <test-method signature="validLoginTest()[pri:0, instance:tests.LoginTestList@385c9627]" started-at="2026-01-10T16:12:24 IST" name="validLoginTest" finished-at="2026-01-10T16:12:24 IST" duration-ms="90" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTestList@20b2475a]" started-at="2025-12-18T11:44:27 IST" name="tearDown" finished-at="2025-12-18T11:44:27 IST" duration-ms="342" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTestList@385c9627]" started-at="2026-01-10T16:12:24 IST" name="tearDown" finished-at="2026-01-10T16:12:24 IST" duration-ms="245" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.LoginTestList -->
-    </test> <!-- Regression Tests -->
-  </suite> <!-- Automation Suite -->
+      <class name="jq.PracticeCode.DropdownTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:jq.PracticeCode.DropdownTest@10683d9d]" started-at="2026-01-10T16:11:56 IST" name="setUp" finished-at="2026-01-10T16:12:06 IST" duration-ms="9194" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDropdownSelection()[pri:0, instance:jq.PracticeCode.DropdownTest@10683d9d]" started-at="2026-01-10T16:12:06 IST" name="testDropdownSelection" finished-at="2026-01-10T16:12:06 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDropdownSelection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:jq.PracticeCode.DropdownTest@10683d9d]" started-at="2026-01-10T16:12:06 IST" name="tearDown" finished-at="2026-01-10T16:12:06 IST" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jq.PracticeCode.DropdownTest -->
+      <class name="jq.PracticeCode.BrokenImagesTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:jq.PracticeCode.BrokenImagesTest@6150c3ec]" started-at="2026-01-10T16:11:38 IST" name="setUp" finished-at="2026-01-10T16:11:42 IST" duration-ms="3707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBrokenImages()[pri:0, instance:jq.PracticeCode.BrokenImagesTest@6150c3ec]" started-at="2026-01-10T16:11:42 IST" name="testBrokenImages" finished-at="2026-01-10T16:11:42 IST" duration-ms="9" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchWindowException">
+            <message>
+              <![CDATA[no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.170)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [73e93ae6f8b16421d16cad350b3adb2a, findElements {using=tag name, value=img}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sugir\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57357}, goog:processID: 20808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57357/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 73e93ae6f8b16421d16cad350b3adb2a]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.170)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [73e93ae6f8b16421d16cad350b3adb2a, findElements {using=tag name, value=img}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sugir\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57357}, goog:processID: 20808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57357/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 73e93ae6f8b16421d16cad350b3adb2a
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElements(ElementLocation.java:182)
+at org.openqa.selenium.remote.ElementLocation.findElements(ElementLocation.java:103)
+at org.openqa.selenium.remote.RemoteWebDriver.findElements(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElements(RemoteWebDriver.java:362)
+at jq.PracticeCode.BrokenImagesTest.testBrokenImages(BrokenImagesTest.java:32)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBrokenImages -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:jq.PracticeCode.BrokenImagesTest@6150c3ec]" started-at="2026-01-10T16:11:42 IST" name="tearDown" finished-at="2026-01-10T16:11:42 IST" duration-ms="198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jq.PracticeCode.BrokenImagesTest -->
+      <class name="jq.PracticeCode.ExplicitWaitExample">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:jq.PracticeCode.ExplicitWaitExample@682b2fa]" started-at="2026-01-10T16:12:29 IST" name="setUp" finished-at="2026-01-10T16:12:30 IST" duration-ms="1233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithExplicitWait()[pri:0, instance:jq.PracticeCode.ExplicitWaitExample@682b2fa]" started-at="2026-01-10T16:12:30 IST" name="testLoginWithExplicitWait" finished-at="2026-01-10T16:12:30 IST" duration-ms="397" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithExplicitWait -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:jq.PracticeCode.ExplicitWaitExample@682b2fa]" started-at="2026-01-10T16:12:30 IST" name="tearDown" finished-at="2026-01-10T16:12:31 IST" duration-ms="229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jq.PracticeCode.ExplicitWaitExample -->
+      <class name="jq.PracticeCode.DragDropExample">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:jq.PracticeCode.DragDropExample@139982de]" started-at="2026-01-10T16:12:24 IST" name="setUp" finished-at="2026-01-10T16:12:28 IST" duration-ms="4446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDragAndDrop()[pri:0, instance:jq.PracticeCode.DragDropExample@139982de]" started-at="2026-01-10T16:12:28 IST" name="testDragAndDrop" finished-at="2026-01-10T16:12:29 IST" duration-ms="305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDragAndDrop -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:jq.PracticeCode.DragDropExample@139982de]" started-at="2026-01-10T16:12:29 IST" name="tearDown" finished-at="2026-01-10T16:12:29 IST" duration-ms="196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jq.PracticeCode.DragDropExample -->
+      <class name="jq.PracticeCode.ScreenshotTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:jq.PracticeCode.ScreenshotTest@7e6f74c]" started-at="2026-01-10T16:11:42 IST" name="setUp" finished-at="2026-01-10T16:11:45 IST" duration-ms="2351" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="takeScreenshot()[pri:0, instance:jq.PracticeCode.ScreenshotTest@7e6f74c]" started-at="2026-01-10T16:11:45 IST" name="takeScreenshot" finished-at="2026-01-10T16:11:45 IST" duration-ms="11" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchWindowException">
+            <message>
+              <![CDATA[no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.170)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [36cb7f5439f919c9c4b7d22538c830ab, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sugir\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63254}, goog:processID: 6584, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63254/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 36cb7f5439f919c9c4b7d22538c830ab]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.170)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [36cb7f5439f919c9c4b7d22538c830ab, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sugir\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63254}, goog:processID: 6584, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63254/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 36cb7f5439f919c9c4b7d22538c830ab
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:591)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:595)
+at org.openqa.selenium.remote.RemoteWebDriver.getScreenshotAs(RemoteWebDriver.java:321)
+at jq.PracticeCode.ScreenshotTest.takeScreenshot(ScreenshotTest.java:29)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:jq.PracticeCode.ScreenshotTest@7e6f74c]" started-at="2026-01-10T16:11:45 IST" name="tearDown" finished-at="2026-01-10T16:11:45 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jq.PracticeCode.ScreenshotTest -->
+      <class name="jq.PracticeCode.FileUploadTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:jq.PracticeCode.FileUploadTest@6989da5e]" started-at="2026-01-10T16:12:17 IST" name="setUp" finished-at="2026-01-10T16:12:21 IST" duration-ms="4460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testFileUpload()[pri:0, instance:jq.PracticeCode.FileUploadTest@6989da5e]" started-at="2026-01-10T16:12:21 IST" name="testFileUpload" finished-at="2026-01-10T16:12:22 IST" duration-ms="511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFileUpload -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:jq.PracticeCode.FileUploadTest@6989da5e]" started-at="2026-01-10T16:12:22 IST" name="tearDown" finished-at="2026-01-10T16:12:22 IST" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jq.PracticeCode.FileUploadTest -->
+      <class name="jq.PracticeCode.BasicAuthTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:jq.PracticeCode.BasicAuthTest@327514f]" started-at="2026-01-10T16:11:29 IST" name="setUp" finished-at="2026-01-10T16:11:34 IST" duration-ms="4740" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBasicAuth()[pri:0, instance:jq.PracticeCode.BasicAuthTest@327514f]" started-at="2026-01-10T16:11:34 IST" name="testBasicAuth" finished-at="2026-01-10T16:11:38 IST" duration-ms="3864" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBasicAuth -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:jq.PracticeCode.BasicAuthTest@327514f]" started-at="2026-01-10T16:11:38 IST" name="tearDown" finished-at="2026-01-10T16:11:38 IST" duration-ms="195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jq.PracticeCode.BasicAuthTest -->
+      <class name="jq.PracticeCode.DisappearingElementsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:jq.PracticeCode.DisappearingElementsTest@5aa9e4eb]" started-at="2026-01-10T16:12:12 IST" name="setUp" finished-at="2026-01-10T16:12:16 IST" duration-ms="4495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDisappearingElements()[pri:0, instance:jq.PracticeCode.DisappearingElementsTest@5aa9e4eb]" started-at="2026-01-10T16:12:16 IST" name="testDisappearingElements" finished-at="2026-01-10T16:12:17 IST" duration-ms="488" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDisappearingElements -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:jq.PracticeCode.DisappearingElementsTest@5aa9e4eb]" started-at="2026-01-10T16:12:17 IST" name="tearDown" finished-at="2026-01-10T16:12:17 IST" duration-ms="172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jq.PracticeCode.DisappearingElementsTest -->
+      <class name="jq.PracticeCode.ImplicitWaitExample">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:jq.PracticeCode.ImplicitWaitExample@1f2586d6]" started-at="2026-01-10T16:11:54 IST" name="setUp" finished-at="2026-01-10T16:11:56 IST" duration-ms="1464" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithImplicitWait()[pri:0, instance:jq.PracticeCode.ImplicitWaitExample@1f2586d6]" started-at="2026-01-10T16:11:56 IST" name="testLoginWithImplicitWait" finished-at="2026-01-10T16:11:56 IST" duration-ms="343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithImplicitWait -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:jq.PracticeCode.ImplicitWaitExample@1f2586d6]" started-at="2026-01-10T16:11:56 IST" name="tearDown" finished-at="2026-01-10T16:11:56 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jq.PracticeCode.ImplicitWaitExample -->
+      <class name="jq.PracticeCode.CheckboxTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:jq.PracticeCode.CheckboxTest@2f4948e4]" started-at="2026-01-10T16:11:50 IST" name="setUp" finished-at="2026-01-10T16:11:54 IST" duration-ms="4586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCheckBoxes()[pri:0, instance:jq.PracticeCode.CheckboxTest@2f4948e4]" started-at="2026-01-10T16:11:54 IST" name="testCheckBoxes" finished-at="2026-01-10T16:11:54 IST" duration-ms="117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckBoxes -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:jq.PracticeCode.CheckboxTest@2f4948e4]" started-at="2026-01-10T16:11:54 IST" name="tearDown" finished-at="2026-01-10T16:11:54 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- jq.PracticeCode.CheckboxTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>

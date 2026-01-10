@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="jq.PracticeCode.BasicAuthTest"/>
+      <class name="jq.PracticeCode.BrokenImagesTest"/>
+      <class name="base.BaseTest"/>
+      <class name="jq.PracticeCode.ScreenshotTest"/>
+      <class name="tests.LoginTest"/>
+      <class name="jq.PracticeCode.ContextMenuTest"/>
+      <class name="jq.PracticeCode.CheckboxTest"/>
+      <class name="jq.PracticeCode.ImplicitWaitExample"/>
+      <class name="jq.PracticeCode.DropdownTest"/>
+      <class name="jq.PracticeCode.AlertHandlingTest"/>
+      <class name="jq.PracticeCode.DisappearingElementsTest"/>
+      <class name="jq.PracticeCode.FileUploadTest"/>
+      <class name="tests.LoginTestList"/>
+      <class name="jq.PracticeCode.DragDropExample"/>
+      <class name="jq.PracticeCode.ExplicitWaitExample"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
