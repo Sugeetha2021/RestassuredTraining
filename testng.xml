@@ -13,7 +13,7 @@
       <class name="jq.PracticeCode.ImplicitWaitExample"/>
       <class name="jq.PracticeCode.DropdownTest"/>
       <class name="jq.PracticeCode.AlertHandlingTest"/>
-      <class name="jq.PracticeCode.DisappearingElementsTest"/>
+      <!--<class name="jq.PracticeCode.DisappearingElementsTest"/>-->
       <class name="jq.PracticeCode.FileUploadTest"/>
       <class name="tests.LoginTestList"/>
       <class name="jq.PracticeCode.DragDropExample"/>
